@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogo</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="Cabecario">
+        <img
+          id="logo"
+          src="assets/img/mercado-livre-88.png"
+          alt="Logo Mercado Livre"
+        />
+
+        <div class="caixa-busca">
+          <input
+            type="text"
+            id="campo-busca"
+            placeholder="Buscar produtos, marcas e movieis..."
+          />
+          <img id="lupa" src="assets/icon/lupa-de-detetive.png" alt="Lupa" />
+        </div>
+
+        <img
+          id="anuncio"
+          src="assets/img/D_NQ_622934-MLA112994323595_062026-OO.webp"
+          alt="Anúncio"
+        />
+      </div>
+
+      <div class="Opcoes">
+        <div class="menu-categorias">
+          <button class="btn-categoria">Categorias ▾</button>
+
+          <ul class="sub-menu">
+            <li><a href="#">Veículos</a></li>
+            <li><a href="#">Supermercado</a></li>
+            <li><a href="#">Farmácia</a></li>
+            <li><a href="#">Tecnologia</a></li>
+            <li><a href="#">Casa e Móveis</a></li>
+          </ul>
+        </div>
+
+        <button type="button">Ofertas</button>
+        <button type="button">Cupons</button>
+        <button type="button">Compras</button>
+        <button type="button">Supermercado</button>
+        <button type="button">Favoritos</button>
+      </div>
+    </header>
+
+    <div class="carrossel-container">
+      <div class="carrossel-trilho">
+        <img src="assets/img/anita.webp" alt="Banner 1" class="banner-img" />
+        <img src="assets/img/1.webp" alt="Banner 2" class="banner-img" />
+        <img src="assets/img/2.webp" alt="Banner 2" class="banner-img" />
+        <img src="assets/img/3.webp" alt="Banner 2" class="banner-img" />
+        <img src="assets/img/4.webp" alt="Banner 2" class="banner-img" />
+        <img src="assets/img/5.webp" alt="Banner 2" class="banner-img" />
+        <img src="assets/img/6.webp" alt="Banner 2" class="banner-img" />
+      </div>
+
+      <button class="seta seta-esquerda" onclick="mudarSlide(-1)">❮</button>
+      <button class="seta seta-direita" onclick="mudarSlide(1)">❯</button>
+    </div>
+
+    <main class="grade-conteudo">
+      <div class="card-produto">
+        <img src="assets/img/p1.webp" alt="Produto 1" />
+        <div class="info-produto">
+          <p class="titulo-produto">
+            Cavalete Lateral Yamaha Fazer 250 Original
+          </p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">77</span>
+            <span class="centavos">78</span>
+          </div>
+          <p class="parcelamento">3x R$ 25,93 sem juros</p>
+          <p class="frete-gratis">Chegará hoje</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p2.webp" alt="Produto 2" />
+        <div class="info-produto">
+          <p class="titulo-produto">Pedaleira Dianteira Direita Completa...</p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">179</span>
+            <span class="centavos">00</span>
+          </div>
+          <p class="parcelamento">10x R$ 17,90 sem juros</p>
+          <p class="frete-gratis">Frete grátis</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p3.webp" alt="Produto 3" />
+        <div class="info-produto">
+          <p class="titulo-produto">Protetor Escapamento Haojue Chopper</p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">167</span>
+            <span class="centavos">00</span>
+          </div>
+          <p class="parcelamento">6x R$ 27,83 sem juros</p>
+          <p class="frete-gratis">Frete grátis</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p4.webp" alt="Produto 4" />
+        <div class="info-produto">
+          <p class="titulo-produto">
+            Cavalete Lateral Pezinho Descanso Motos Biz 125...
+          </p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">51</span>
+            <span class="centavos">23</span>
+          </div>
+          <p class="parcelamento">12x no cartão</p>
+          <p class="frete-gratis">26% OFF</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p5.webp" alt="Produto 5" />
+        <div class="info-produto">
+          <p class="titulo-produto">Suporte Adaptador Guidão Moto Universal</p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">34</span>
+            <span class="centavos">50</span>
+          </div>
+          <p class="parcelamento">Envio imediato</p>
+          <p class="frete-gratis">9% OFF</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p6.webp" alt="Produto 6" />
+        <div class="info-produto">
+          <p class="titulo-produto">
+            Cavalete Apoio Lateral Chopper 150 Original
+          </p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">75</span>
+            <span class="centavos">00</span>
+          </div>
+          <p class="parcelamento">À vista no boleto</p>
+          <p class="frete-gratis">Frete grátis</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p7.webp" alt="Produto 7" />
+        <div class="info-produto">
+          <p class="titulo-produto">
+            Cavalete Apoio Lateral Chopper 150 Original
+          </p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">75</span>
+            <span class="centavos">00</span>
+          </div>
+          <p class="parcelamento">À vista no boleto</p>
+          <p class="frete-gratis">Frete grátis</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p8.webp" alt="Produto 8" />
+        <div class="info-produto">
+          <p class="titulo-produto">
+            Cavalete Apoio Lateral Chopper 150 Original
+          </p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">75</span>
+            <span class="centavos">00</span>
+          </div>
+          <p class="parcelamento">À vista no boleto</p>
+          <p class="frete-gratis">Frete grátis</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p9.webp" alt="Produto 9" />
+        <div class="info-produto">
+          <p class="titulo-produto">
+            Cavalete Apoio Lateral Chopper 150 Original
+          </p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">75</span>
+            <span class="centavos">00</span>
+          </div>
+          <p class="parcelamento">À vista no boleto</p>
+          <p class="frete-gratis">Frete grátis</p>
+        </div>
+      </div>
+
+      <div class="card-produto">
+        <img src="assets/img/p10.webp" alt="Produto 10" />
+        <div class="info-produto">
+          <p class="titulo-produto">
+            Cavalete Apoio Lateral Chopper 150 Original
+          </p>
+          <div class="bloco-preco">
+            <span class="cifrao">R$</span>
+            <span class="valor-inteiro">75</span>
+            <span class="centavos">00</span>
+          </div>
+          <p class="parcelamento">À vista no boleto</p>
+          <p class="frete-gratis">Frete grátis</p>
+        </div>
+      </div>
+    </main>
+
+    <div class="container-anuncios">
+      <div class="banner-comercial">
+        <img src="assets/img/c2.webp" alt="Banner Comercial Final" />
+      </div>
+
+      <div class="banner-comercial">
+        <img src="assets/img/c1.webp" alt="Banner Comercial Final" />
+      </div>
+    </div>
+
+    <script src="js/index.js"></script>
+  </body>
+</html>
